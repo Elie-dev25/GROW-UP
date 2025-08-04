@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GROW UP - Formation Entrepreneuriat Digital Premium</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+   
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-container">
+                <a href="#" class="logo">
+                    <div class="logo-icon">🌱</div>
+                    <span>GROW UP</span>
+                </a>
+            <ul class="nav-links">
+                    <li><a href="#features">Programme</a></li>
+                    <li><a href="#curriculum">Curriculum</a></li>
+                    <li><a href="#network">Réseau</a></li>
+                    <li><a href="#testimonials">Témoignages</a></li>
+                    <li><a href="#" class="nav-cta" onclick="openModal()">S'inscrire</a></li>
+            </ul>
+                <button class="nav-cta" onclick="openModal()" style="display: none;" id="mobile-cta">S'inscrire</button>
+            </div>
+        </div>
+        </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-background">
+            <img src="baniere.jpeg" alt="GROW UP Bannière" class="hero-bg-image">
+            <div class="hero-overlay"></div>
+        </div>
+            <div class="container">
+            <div class="hero-container">
+                <div class="hero-content">
+                    <h1>Transforme ta passion en business digital rentable</h1>
+                    <p class="hero-subtitle">
+                        Rejoins la formation d'entrepreneuriat digital la plus complète du Cameroun. 
+                        Maîtrise l'infographie, développe ton réseau et génère des revenus dès le premier mois.
+                    </p>
+                    
+                    <div class="hero-stats">
+                        <div class="hero-stat">
+                            <span class="hero-stat-number">300+</span>
+                            <span class="hero-stat-label">Étudiants formés</span>
+                        </div>
+                        <div class="hero-stat">
+                            <span class="hero-stat-number">92%</span>
+                            <span class="hero-stat-label">Taux de réussite</span>
+                    </div>
+                        <div class="hero-stat">
+                            <span class="hero-stat-number">10M+</span>
+                            <span class="hero-stat-label">FCFA distribués</span>
+                        </div>
+                    </div>
+
+                    <div class="hero-actions">
+                        <button class="btn-primary" onclick="openModal()">
+                            🚀 Commencer maintenant
+                        </button>
+                        <a href="#curriculum" class="btn-secondary">
+                            📖 Voir le programme
+                        </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+            <div class="container">
+            <div class="features-header">
+                <h2>Pourquoi choisir GROW UP ?</h2>
+                <p>Une formation complète qui combine apprentissage pratique, opportunités de revenus et accompagnement personnalisé</p>
+            </div>
+            
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🎨</div>
+                    <h3>Formation Complète</h3>
+                    <p>Maîtrise Photoshop, Illustrator, Canva et les techniques d'impression numérique avec des projets concrets</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">💼</div>
+                    <h3>Business Ready</h3>
+                    <p>Apprends les stratégies marketing, la prospection client et la gestion d'entreprise digitale</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">🎁</div>
+                    <h3>Matériel Offert</h3>
+                    <p>Reçois un ordinateur portable et une imprimante étiquettes pour lancer ton activité</p>
+                    </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">🌐</div>
+                    <h3>Réseau 3x3</h3>
+                    <p>Développe ton réseau professionnel et génère des revenus passifs grâce au parrainage</p>
+                    </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">👨‍🏫</div>
+                    <h3>Accompagnement</h3>
+                    <p>Bénéficie d'un suivi personnalisé avec des mentors expérimentés du secteur</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">📈</div>
+                    <h3>Revenus Immédiats</h3>
+                    <p>Commence à gagner de l'argent dès les premières semaines de formation</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    <!-- Curriculum Section -->
+    <section class="curriculum" id="curriculum">
+            <div class="container">
+            <div class="curriculum-container">
+                <div class="curriculum-sidebar">
+                    <h2>Programme de Formation</h2>
+                    <p>Un parcours progressif en 5 modules pour devenir un entrepreneur digital accompli</p>
+                    
+                    <div class="curriculum-stats">
+                        <div class="curriculum-stat">
+                            <span class="curriculum-stat-number">40h</span>
+                            <span class="curriculum-stat-label">de contenu</span>
+                        </div>
+                        <div class="curriculum-stat">
+                            <span class="curriculum-stat-number">15</span>
+                            <span class="curriculum-stat-label">projets pratiques</span>
+                        </div>
+                        <div class="curriculum-stat">
+                            <span class="curriculum-stat-number">24/7</span>
+                            <span class="curriculum-stat-label">support</span>
+                        </div>
+                        <div class="curriculum-stat">
+                            <span class="curriculum-stat-number">3</span>
+                            <span class="curriculum-stat-label">niveaux</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="curriculum-modules">
+                    <div class="module-card">
+                        <div class="module-header" onclick="toggleModule(this)">
+                            <div class="module-title">🎨 Module 1: Fondamentaux du Design</div>
+                            <div class="module-icon">▼</div>
+                        </div>
+                        <div class="module-content">
+                            <div class="lesson-list">
+                                <div class="lesson-item">
+                                    <div class="lesson-icon">📖</div>
+                                    <div class="lesson-info">
+                                        <div class="lesson-title">Introduction au design graphique</div>
+                                        <div class="lesson-duration">45 min</div>
+                                    </div>
+                                </div>
+                                <div class="lesson-item">
+                                    <div class="lesson-icon">🎯</div>
+                                    <div class="lesson-info">
+                                        <div class="lesson-title">Théorie des couleurs et typographie</div>
+                                        <div class="lesson-duration">60 min</div>
+                                    </div>
+                                </div>
+                                <div class="lesson-item">
+                                    <div class="lesson-icon">💻</div>
+                                    <div class="lesson-info">
+                                        <div class="lesson-title">Prise en main de Photoshop</div>
+                                        <div class="lesson-duration">90 min</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="module-card">
+                        <div class="module-header" onclick="toggleModule(this)">
+                            <div class="module-title">🖥️ Module 2: Maîtrise des Outils</div>
+                            <div class="module-icon">▼</div>
+                        </div>
+                        <div class="module-content">
+                            <div class="lesson-list">
+                                <div class="lesson-item">
+                                    <div class="lesson-icon">🎨</div>
+                                    <div class="lesson-info">
+                                        <div class="lesson-title">Photoshop avancé</div>
+                                        <div class="lesson-duration">120 min</div>
+                                    </div>
+                                </div>
+                                <div class="lesson-item">
+                                    <div class="lesson-icon">✏️</div>
+                                    <div class="lesson-info">
+                                        <div class="lesson-title">Illustrator pour logos</div>
+                                        <div class="lesson-duration">90 min</div>
+                                    </div>
+                                </div>
+                                <div class="lesson-item">
+                                    <div class="lesson-icon">📱</div>
+                                    <div class="lesson-info">
+                                        <div class="lesson-title">Canva pour réseaux sociaux</div>
+                                        <div class="lesson-duration">60 min</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="module-card">
+                        <div class="module-header" onclick="toggleModule(this)">
+                            <div class="module-title">🖨️ Module 3: Impression Numérique</div>
+                            <div class="module-icon">▼</div>
+                        </div>
+                        <div class="module-content">
+                            <div class="lesson-list">
+                                <div class="lesson-item">
+                                    <div class="lesson-icon">📄</div>
+                                    <div class="lesson-info">
+                                        <div class="lesson-title">Préparation fichiers impression</div>
+                                        <div class="lesson-duration">45 min</div>
+                                    </div>
+                                </div>
+                                <div class="lesson-item">
+                                    <div class="lesson-icon">🏷️</div>
+                                    <div class="lesson-info">
+                                        <div class="lesson-title">Création stickers et étiquettes</div>
+                                        <div class="lesson-duration">75 min</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="module-card">
+                        <div class="module-header" onclick="toggleModule(this)">
+                            <div class="module-title">📢 Module 4: Marketing Digital</div>
+                            <div class="module-icon">▼</div>
+                        </div>
+                        <div class="module-content">
+                            <div class="lesson-list">
+                                <div class="lesson-item">
+                                    <div class="lesson-icon">📊</div>
+                                    <div class="lesson-info">
+                                        <div class="lesson-title">Stratégies marketing</div>
+                                        <div class="lesson-duration">90 min</div>
+                                    </div>
+                                </div>
+                                <div class="lesson-item">
+                                    <div class="lesson-icon">🎯</div>
+                                    <div class="lesson-info">
+                                        <div class="lesson-title">Prospection client</div>
+                                        <div class="lesson-duration">60 min</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="module-card">
+                        <div class="module-header" onclick="toggleModule(this)">
+                            <div class="module-title">💼 Module 5: Business & Réseau</div>
+                            <div class="module-icon">▼</div>
+                        </div>
+                        <div class="module-content">
+                            <div class="lesson-list">
+                                <div class="lesson-item">
+                                    <div class="lesson-icon">💰</div>
+                                    <div class="lesson-info">
+                                        <div class="lesson-title">Gestion financière</div>
+                                        <div class="lesson-duration">75 min</div>
+                                    </div>
+                                </div>
+                                <div class="lesson-item">
+                                    <div class="lesson-icon">🌐</div>
+                                    <div class="lesson-info">
+                                        <div class="lesson-title">Développement réseau 3x3</div>
+                                        <div class="lesson-duration">90 min</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    <!-- Network Section -->
+    <section class="network" id="network">
+            <div class="container">
+            <div class="network-container">
+                <div class="network-header">
+                    <h2>💸 Le Système de Réseau 3x3</h2>
+                    <p>Un modèle de croissance exponentielle qui récompense ton engagement et celui de ton réseau</p>
+                </div>
+
+                <div class="network-visual">
+                    <div class="network-tree">
+                        <!-- Niveau 0: Toi -->
+                        <div class="network-level level-0">
+                            <div class="network-node" data-count="Toi">1</div>
+                        </div>
+                        
+                        <!-- Niveau 1: 3 personnes -->
+                        <div class="network-level level-1">
+                            <div class="network-node" data-count="Niveau 1">3</div>
+                            <div class="network-node" data-count="Niveau 1">3</div>
+                            <div class="network-node" data-count="Niveau 1">3</div>
+                        </div>
+                        
+                        <!-- Niveau 2: 9 personnes -->
+                        <div class="network-level level-2">
+                            <div class="network-node" data-count="Niveau 2">9</div>
+                            <div class="network-node" data-count="Niveau 2">9</div>
+                            <div class="network-node" data-count="Niveau 2">9</div>
+                            <div class="network-node" data-count="Niveau 2">9</div>
+                            <div class="network-node" data-count="Niveau 2">9</div>
+                            <div class="network-node" data-count="Niveau 2">9</div>
+                            <div class="network-node" data-count="Niveau 2">9</div>
+                            <div class="network-node" data-count="Niveau 2">9</div>
+                            <div class="network-node" data-count="Niveau 2">9</div>
+                        </div>
+                        
+                        <!-- Niveau 3: 27 personnes -->
+                        <div class="network-level level-3">
+                            <div class="network-node" data-count="Niveau 3">27</div>
+                            <div class="network-node" data-count="Niveau 3">27</div>
+                            <div class="network-node" data-count="Niveau 3">27</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="network-earnings">
+                    <h3 class="earnings-title">💰 Potentiel de Revenus</h3>
+                    <p>Simulation basée sur un réseau complet de 39 personnes</p>
+                    
+                    <div class="earnings-breakdown">
+                        <div class="earnings-item">
+                            <span class="earnings-amount">45K</span>
+                            <span class="earnings-label">FCFA / Niveau 1</span>
+                        </div>
+                        <div class="earnings-item">
+                            <span class="earnings-amount">405K</span>
+                            <span class="earnings-label">FCFA / Niveau 2</span>
+                        </div>
+                        <div class="earnings-item">
+                            <span class="earnings-amount">1.2M</span>
+                            <span class="earnings-label">FCFA / Niveau 3</span>
+                        </div>
+                        <div class="earnings-item">
+                            <span class="earnings-amount">23M+</span>
+                            <span class="earnings-label">FCFA Potentiel Total</span>
+                        </div>
+                    </div>
+                </div>
+                </div>
+            </div>
+        </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials" id="testimonials">
+            <div class="container">
+            <div class="testimonials-header">
+                <h2>Ce que disent nos étudiants</h2>
+                <p>Des témoignages authentiques de personnes qui ont transformé leur vie</p>
+            </div>
+
+                <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        "GROW UP a complètement changé ma vie. En 6 mois, j'ai développé mes compétences en design et je gagne maintenant plus de 500 000 FCFA par mois avec mon activité de graphisme."
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">AK</div>
+                        <div class="testimonial-info">
+                            <h4>Aminata Kone</h4>
+                            <p>Graphiste Indépendante</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        "Le système de réseau 3x3 est génial ! J'ai constitué une équipe de 12 personnes et les revenus passifs commencent à arriver. L'ordinateur offert était un plus énorme."
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">ID</div>
+                        <div class="testimonial-info">
+                            <h4>Ibrahim Diallo</h4>
+                            <p>Entrepreneur Digital</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        "Formation très complète avec un accompagnement exceptionnel. Les formateurs sont patients et toujours disponibles. Je recommande vivement GROW UP !"
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">FS</div>
+                        <div class="testimonial-info">
+                            <h4>Fatou Sow</h4>
+                            <p>Étudiante Niveau 2</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container">
+            <h2>Transforme ta passion en succès</h2>
+            <p>Rejoins plus de 300 entrepreneurs qui ont déjà changé leur destin</p>
+            <div class="cta-actions">
+                <button class="btn-white" onclick="openModal()">
+                    🚀 Commencer maintenant
+                </button>
+                </div>
+            </div>
+        </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>🌱 GROW UP</h3>
+                    <p>La formation d'entrepreneuriat digital qui transforme des vies au Cameroun.</p>
+                    <p>Forme-toi, entreprends, grandis !</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact</h3>
+                    <a href="tel:+237">📱 +237 XXX XXX XXX</a>
+                    <a href="mailto:contact@growup.cm">✉️ contact@growup.cm</a>
+                    <p>📍 Yaoundé, Cameroun</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Liens Rapides</h3>
+                    <a href="#features">Programme</a>
+                    <a href="#curriculum">Curriculum</a>
+                    <a href="#network">Réseau 3x3</a>
+                    <a href="#testimonials">Témoignages</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025 GROW UP. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal -->
+    <div class="modal" id="inscriptionModal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal()">×</button>
+            <div class="modal-header">
+                <h2>🎯 Inscription GROW UP</h2>
+                <p>Commence ton parcours vers l'entrepreneuriat digital</p>
+            </div>
+            <form class="inscription-form" onsubmit="handleSubmit(event)">
+                <div class="form-group">
+                    <label class="form-label">Nom complet *</label>
+                    <input type="text" class="form-input" placeholder="Votre nom complet" required>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Téléphone *</label>
+                    <input type="tel" class="form-input" placeholder="+237 XXX XXX XXX" required>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Email *</label>
+                    <input type="email" class="form-input" placeholder="votre@email.com" required>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Niveau souhaité *</label>
+                    <select class="form-select" required>
+                        <option value="">Choisir votre niveau</option>
+                        <option value="apprenant">🔹 Apprenant - Formation de base</option>
+                        <option value="stagiaire">🔹 Stagiaire - Pratique avancée</option>
+                        <option value="partenaire">🔹 Partenaire - Graphiste expert</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Expérience en design</label>
+                    <select class="form-select">
+                        <option value="">Sélectionner</option>
+                        <option value="debutant">Débutant complet</option>
+                        <option value="intermediaire">Quelques notions</option>
+                        <option value="avance">Niveau intermédiaire</option>
+                    </select>
+                </div>
+                <button type="submit" class="form-submit">
+                    🚀 Valider mon inscription
+                </button>
+            </form>
+        </div>
+    </div>
+</body>
+</html>
